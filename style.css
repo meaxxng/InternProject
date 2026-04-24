@@ -1,0 +1,307 @@
+/* Custom Styles for EESH Command Center */
+
+body {
+    font-family: 'Kanit', sans-serif;
+    overflow-x: hidden;
+}
+
+.bg-dark-green {
+    background-color: #004d40;
+}
+
+.text-dark-green {
+    color: #004d40;
+}
+
+.nav-btn {
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.nav-btn:hover {
+    background-color: #00695c;
+    color: white;
+}
+
+.earth_img {
+    width: 20%;
+}
+
+/* Page Management */
+.page {
+    display: none;
+    min-height: calc(100vh - 64px);
+}
+
+.page.active {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Fullscreen Game Containers */
+.game-container-full {
+    flex-grow: 1;
+    width: 100%;
+    max-width: 100% !important;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.game-screen {
+    flex-grow: 1;
+    min-height: 60vh;
+    position: relative;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Environment Game Styles */
+.bin {
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.bin:hover {
+    transform: scale(1.05);
+}
+
+.trash-img {
+    cursor: grab;
+    max-width: 120px;
+    transition: opacity 0.5s;
+    user-select: none;
+}
+
+.fade-wrong {
+    opacity: 0.3;
+}
+
+.tooltip {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    z-index: 50;
+    display: none;
+    pointer-events: none;
+    max-width: 200px;
+}
+
+/* Energy Game Styles */
+.energy-item {
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-size: 5rem;
+    user-select: none;
+}
+
+.energy-item:hover {
+    transform: scale(1.1);
+}
+
+.time-btn {
+    transition: all 0.2s;
+    color: #666;
+}
+
+.time-btn.active {
+    color: #004d40;
+    font-weight: bold;
+}
+
+/* เพิ่มความลื่นไหลให้แถบเวลา */
+#word-progress-bar {
+    transition: width 1s linear, background-color 0.3s;
+}
+
+/* Safety Game Styles */
+.safety-point {
+    position: absolute;
+    cursor: pointer;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.safety-point:hover {
+    border-color: #fb923c;
+    background: rgba(251, 146, 60, 0.2);
+}
+
+.safety-found {
+    border-color: #4ade80 !important;
+    background: rgba(74, 222, 128, 0.3) !important;
+    pointer-events: none;
+}
+
+/* เพิ่มต่อท้ายไฟล์ style.css */
+#word-slots div {
+    box-shadow: inset 0 -4px 0 rgba(234, 179, 8, 0.2);
+    transition: all 0.2s;
+}
+
+#word-options button:active {
+    transform: translateY(4px);
+}
+
+
+/* คลุมส่วนเนื้อหาความรู้ไม่ลับ */
+.knowledge-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fdfdfd;
+}
+
+/* ปรับแต่งฝั่งวงล้อ */
+.wheel-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ปรับแต่งปุ่มหมุนให้ดูมีมิติ */
+.spin-btn {
+    margin-top: 30px;
+    padding: 12px 35px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+    transition: all 0.3s ease;
+}
+
+.spin-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(46, 204, 113, 0.4);
+}
+
+/* ปรับแต่งฝั่งแสดงข้อมูล (Card Design) */
+.knowledge-card {
+    flex: 1.2;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    min-height: 400px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    transition: opacity 0.5s ease;
+}
+
+#knowledge-title {
+    color: #2c3e50;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #2ecc71;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+#knowledge-text {
+    color: #7f8c8d;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+#knowledge-img {
+    width: 100%;
+    /*max-height: 250px;*/
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* แถบเวลา */
+#game-progress-bar {
+    width: 100%;
+    /* เริ่มต้นเต็ม 100% */
+    transition: width 1s linear, background-color 0.5s ease;
+}
+
+/* สีตามสถานะ */
+.bg-timer-green {
+    background-color: #22c55e !important;
+}
+
+.bg-timer-yellow {
+    background-color: #eab308 !important;
+}
+
+.bg-timer-red {
+    background-color: #ef4444 !important;
+}
+
+/* ปุ่มที่เลือก */
+.time-btn.active {
+    background-color: #004d40 !important;
+    color: white;
+}
+
+
+.game-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+canvas {
+    border: 5px solid #2ecc71;
+    background-color: #fff;
+    border-radius: 10px;
+    display: block;
+}
+
+.score {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.controls-hint {
+    margin-top: 15px;
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+#game-msg {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid #2ecc71;
+    display: none;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+#health-canvas {
+    max-width: 100%; /* ปรับขนาดช่องเล่นเกมให้พอดีหน้าจอ */
+    height: auto;
+    margin: 0 auto;
+    background: #000;
+    display: block;
+    border-radius: 10px;
+}

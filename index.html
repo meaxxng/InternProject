@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ศูนย์บัญชาการพิทักษ์โลก</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+
+    <nav class="bg-white text-dark-green px-6 py-3 flex justify-between items-center sticky top-0 z-50 shadow-lg h-16">
+        <div class="flex items-center gap-3">
+            <div class="bg-white p-1 rounded">
+                <div class="w-8 h-8 flex items-center justify-center">
+                    <img src="eesh.jpg" alt="EESH Logo" class="w-full h-full object-contain">
+                </div>
+            </div>
+            <span class="text-lg md:text-xl font-bold tracking-wide hidden sm:inline">Energy Environment Safety and
+                Health</span>
+            <span class="text-lg font-bold sm:hidden">EESH</span>
+        </div>
+        <div class="flex gap-1 text-sm md:text-base">
+            <button onclick="showPage('home')" class="nav-btn px-4 py-2 rounded">Home</button>
+            <button onclick="showPage('energy')" class="nav-btn px-4 py-2 rounded">ภารกิจทายคำมหัศจรรย์</button>
+            <button onclick="showPage('environment')" class="nav-btn px-4 py-2 rounded">ภารกิจถังมหัศจรรย์</button>
+            <button onclick="showPage('safety')" class="nav-btn px-4 py-2 rounded">ภารกิจสายตาเหยี่ยว</button>
+            <button onclick="showPage('health')" class="nav-btn px-4 py-2 rounded">ภารกิจพลังชีวิต</button>
+            <button onclick="showPage('knowledge')" class="nav-btn px-4 py-2 rounded">ความรู้ไม่ลับ</button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="page active">
+            <div
+                class="relative h-[300px] md:h-[400px] bg-blue-900 flex items-center justify-center overflow-hidden shrink-0">
+                <img src="earth.png" alt="EESH Logo" class="earth_img">
+                <div class="absolute inset-0 flex flex-wrap gap-2 opacity-20">
+                    <div class="w-20 h-20 bg-white rounded-full"></div>
+                    <div class="w-32 h-32 bg-green-400 rounded-full"></div>
+                </div>
+                <h1
+                    class="relative z-20 text-4xl md:text-7xl font-bold text-yellow-400 drop-shadow-2xl text-center px-4">
+                    ศูนย์บัญชาการพิทักษ์โลก
+                </h1>
+            </div>
+
+            <div class="max-w-6xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-10">
+                <div
+                    class="w-48 h-48 md:w-64 md:h-64 bg-yellow-100 rounded-full flex items-center justify-center text-6xl md:text-8xl animate-bounce shrink-0">
+                    <img src="character_hero.png" alt="EESH Logo" class="w-30 h-30 object-contain">
+                </div>
+                <div class="flex-1">
+                    <h2 class="text-3xl font-bold text-dark-green mb-4">ยินดีต้อนรับเหล่าผู้พิทักษ์ตัวน้อย!</h2>
+                    <p class="text-xl text-gray-700 leading-relaxed">
+                        "ยินดีต้อนรับเหล่าผู้พิทักษ์ตัวน้อย! พร้อมที่จะเรียนรู้วิธีดูแลโลกและตัวเองหรือยัง?"
+                        มาร่วมทำภารกิจเพื่อโลกที่น่าอยู่กันเถอะ!
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white py-12">
+                <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-6 border-l-8 border-green-500 bg-green-50 rounded-r-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2">⚡ พลังงานสะอาดเพื่ออนาคต</h3>
+                        <p class="text-gray-600">เรียนรู้การประหยัดไฟและใช้พลังงานจากธรรมชาติ</p>
+                    </div>
+                    <div class="p-6 border-l-8 border-blue-500 bg-blue-50 rounded-r-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2">🛡️ ความปลอดภัยเริ่มต้นที่ตัวเรา</h3>
+                        <p class="text-gray-600">ระวังอันตรายรอบตัว เพื่อให้เล่นสนุกได้อย่างเต็มที่</p>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="max-w-4xl mx-auto my-10 p-8 bg-yellow-50 border-2 border-dashed border-yellow-400 rounded-3xl text-center relative mb-20 mx-4">
+                <span
+                    class="absolute -top-5 left-1/2 -translate-x-1/2 bg-yellow-400 text-white px-4 py-1 rounded-full font-bold">Did
+                    you know?</span>
+                <p id="fun-fact" class="text-lg text-yellow-800 italic">"การปิดไฟดวงที่ไม่ใช้
+                    ช่วยลดการปล่อยก๊าซเรือนกระจกได้เยอะเลยนะ!"</p>
+            </div>
+        </section>
+
+
+
+        <section id="energy" class="page px-4">
+            <div class="game-container-full">
+                <div class="text-center mb-4">
+                    <h1 class="text-3xl font-bold text-dark-green">✨ ภารกิจทายคำมหัศจรรย์</h1>
+                </div>
+                <div class="max-w-4xl mx-auto px-6 mb-10">
+                    <div
+                        class="bg-white p-6 rounded-3xl shadow-md border-2 border-dark-green flex flex-col md:flex-row items-center justify-between gap-4">
+                        <h3 class="font-bold text-lg text-dark-green">🕒 ตั้งค่าเวลาปฏิบัติภารกิจ:</h3>
+                        <div class="flex gap-2" id="time-selector">
+                            <button onclick="setGameTimer(30)"
+                                class="time-btn px-6 py-2 rounded-full border-2 border-dark-green active" id="btn-30">30
+                                วิ</button>
+                            <button onclick="setGameTimer(60)"
+                                class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-60">1.00
+                                นาที</button>
+                            <button onclick="setGameTimer(90)"
+                                class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-90">1.30
+                                นาที</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full bg-gray-200 h-4 rounded-full overflow-hidden mb-4">
+                    <div id="game-progress-bar" class="bg-yellow-400 h-full w-full transition-all duration-1000 linear">
+                    </div>
+                </div>
+                <div class="game-screen bg-white shadow-xl border-t-8 border-yellow-400 p-4 md:p-8">
+                    <div class="flex justify-between mb-4">
+                        <div class="bg-gray-100 px-6 py-2 rounded-full font-bold text-xl">ด่านที่: <span
+                                id="word-level">1</span></div>
+                        <div class="bg-green-100 px-6 py-2 rounded-full font-bold text-xl text-green-700">คะแนน: <span
+                                id="word-score">0</span></div>
+                    </div>
+
+                    <div id="word-game-area"
+                        class="flex-grow bg-yellow-50 rounded-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-center p-6 gap-8">
+
+                        <div id="word-image" class="w-full md:w-2/5 flex justify-center items-center">
+                            <div class="text-8xl">🖼️</div>
+                        </div>
+
+                        <div class="w-full md:w-2/5 flex flex-col items-center">
+                            <div id="word-slots" class="flex gap-2 mb-8 flex-wrap justify-center"></div>
+                            <div id="word-options" class="flex gap-3 flex-wrap justify-center mb-6"></div>
+
+                            <div class="flex gap-4 mb-4">
+                                <button onclick="clearWord()"
+                                    class="bg-gray-400 text-white px-6 py-2 rounded-xl font-bold hover:bg-gray-500">ล้างคำตอบ</button>
+                                <button onclick="submitWord()"
+                                    class="bg-green-500 text-white px-8 py-2 rounded-xl font-bold text-xl hover:scale-105 transition shadow-lg">ส่งคำตอบ</button>
+                            </div>
+
+                            <div id="word-feedback" class="h-8 text-lg font-bold transition-all duration-300"></div>
+                        </div>
+
+                        <div id="word-start-overlay"
+                            class="absolute inset-0 bg-white/90 z-20 flex items-center justify-center">
+                            <button onclick="startWordGame()"
+                                class="bg-yellow-500 text-white px-10 py-4 rounded-2xl text-2xl font-bold hover:scale-105 transition">เริ่มภารกิจทายคำ!</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="environment" class="page px-4">
+            <div class="game-container-full">
+                <div class="text-center mb-4">
+                    <h1 class="text-3xl font-bold text-dark-green">เกมคัดแยกขยะ</h1>
+                </div>
+                <div
+                    class="bg-white p-6 rounded-3xl shadow-md border-2 border-dark-green flex flex-col md:flex-row items-center justify-between gap-4">
+                    <h3 class="font-bold text-lg text-dark-green">🕒 ตั้งค่าเวลาปฏิบัติภารกิจ:</h3>
+                    <div class="flex gap-2" id="time-selector">
+                        <button onclick="setGameTimer(30)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green active" id="btn-30">30
+                            วิ</button>
+                        <button onclick="setGameTimer(60)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-60">1.00
+                            นาที</button>
+                        <button onclick="setGameTimer(90)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-90">1.30
+                            นาที</button>
+                    </div>
+                </div>
+                <div id="game-board" class="game-screen bg-emerald-50 p-4 md:p-8 relative shadow-inner">
+                    <div class="w-full flex justify-between items-center mb-4">
+                        <div
+                            class="bg-white px-6 py-2 rounded-full shadow font-bold text-xl md:text-2xl text-green-600 border-2 border-green-200">
+                            คะแนน: <span id="env-score">0</span></div>
+                    </div>
+                    <div id="trash-container" class="flex-grow flex items-center justify-center relative">
+                        <div id="active-trash" class="trash-img text-8xl md:text-9xl" style="display: none;"></div>
+                        <div id="start-overlay" class="absolute inset-0 flex items-center justify-center">
+                            <button onclick="startEnvGame()"
+                                class="bg-dark-green text-white px-10 py-4 rounded-2xl text-2xl font-bold hover:scale-105 transition shadow-lg">เริ่มเล่น!</button>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full mt-6">
+                        <div onclick="dropTrash('organic')"
+                            class="bin bg-green-500 p-4 rounded-2xl text-white font-bold text-center">
+                            <div img src="2.png" alt="EESHwaste" class="text-3xl mb-1"></div> ขยะอินทรีย์
+                        </div>
+                        <div onclick="dropTrash('general')"
+                            class="bin bg-blue-500 p-4 rounded-2xl text-white font-bold text-center">
+                            <div img src="3.png" alt="EESHwaste" class="text-3xl mb-1"></div> ขยะทั่วไป
+                        </div>
+                        <div onclick="dropTrash('recycle')"
+                            class="bin bg-yellow-400 p-4 rounded-2xl text-gray-800 font-bold text-center">
+                            <div class="text-3xl mb-1">♻️</div> ขยะรีไซเคิล
+                        </div>
+                        <div onclick="dropTrash('hazard')"
+                            class="bin bg-red-600 p-4 rounded-2xl text-white font-bold text-center">
+                            <div img src="4.png" alt="EESHwaste" class="text-3xl mb-1"></div> ขยะอันตราย
+                        </div>
+                    </div>
+                    <div id="game-tooltip" class="tooltip"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="safety" class="page px-4">
+            <div class="game-container-full">
+                <div class="text-center mb-4">
+                    <h1 class="text-3xl font-bold text-orange-600">🛡️ นักสืบจุดเสี่ยง</h1>
+                </div>
+                <div
+                    class="bg-white p-6 rounded-3xl shadow-md border-2 border-dark-green flex flex-col md:flex-row items-center justify-between gap-4">
+                    <h3 class="font-bold text-lg text-dark-green">🕒 ตั้งค่าเวลาปฏิบัติภารกิจ:</h3>
+                    <div class="flex gap-2" id="time-selector">
+                        <button onclick="setGameTimer(30)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green active" id="btn-30">30
+                            วิ</button>
+                        <button onclick="setGameTimer(60)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-60">1.00
+                            นาที</button>
+                        <button onclick="setGameTimer(90)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-90">1.30
+                            นาที</button>
+                    </div>
+                </div>
+                <div class="game-screen bg-white p-4 shadow-xl border-t-8 border-orange-500 relative">
+                    <div class="flex justify-between mb-4 px-4">
+                        <div class="font-bold text-xl">พบจุดเสี่ยง: <span id="safety-count">0</span>/8</div>
+                        <div class="font-bold text-xl text-red-500">เวลา: <span id="safety-timer">60</span>s</div>
+                    </div>
+                    <div id="safety-scene"
+                        class="flex-grow relative w-full bg-slate-200 rounded-2xl overflow-hidden border-4 border-slate-300">
+                        <div class="absolute inset-0 flex items-center justify-center opacity-10 text-9xl">🏭</div>
+                        <div id="safety-start-overlay"
+                            class="absolute inset-0 bg-black/60 z-20 flex items-center justify-center">
+                            <button onclick="startSafetyGame()"
+                                class="bg-orange-500 text-white px-10 py-4 rounded-2xl text-2xl font-bold hover:scale-105 transition">เริ่มสืบสวน!</button>
+                        </div>
+                    </div>
+                    <p id="safety-hint" class="mt-4 text-center text-gray-500 italic">คำแนะนำ:
+                        สังเกตสิ่งของที่วางไม่เป็นระเบียบหรือของมีคม</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="health" class="page px-4">
+            <div class="game-container-full max-w-4xl mx-auto">
+                <div class="text-center mb-4">
+                    <h1 class="text-3xl font-bold text-blue-600">💪 ภารกิจสุขภาพฮีโร่</h1>
+                </div>
+                <div
+                    class="bg-white p-6 rounded-3xl shadow-md border-2 border-dark-green flex flex-col md:flex-row items-center justify-between gap-4">
+                    <h3 class="font-bold text-lg text-dark-green">🕒 ตั้งค่าเวลาปฏิบัติภารกิจ:</h3>
+                    <div class="flex gap-2" id="time-selector">
+                        <button onclick="setGameTimer(30)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green active" id="btn-30">30
+                            วิ</button>
+                        <button onclick="setGameTimer(60)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-60">1.00
+                            นาที</button>
+                        <button onclick="setGameTimer(90)"
+                            class="time-btn px-6 py-2 rounded-full border-2 border-dark-green" id="btn-90">1.30
+                            นาที</button>
+                    </div>
+                </div>
+                <div class="game-card">
+                    <div class="score">คะแนนสุขภาพ: <span id="scoreVal">0</span></div>
+                    <div style="position: relative; display: flex; justify-content: center; align-items: center;">
+                        <!-- ข้อความแจ้งเตือนเมื่อจบเกม -->
+                        <div id="game-msg">
+                            <h2 style="color: #e74c3c; margin-top: 0;">เกมจบแล้ว!</h2>
+                            <p id="final-score">คะแนนของคุณคือ: 0</p>
+                            <button onclick="resetGame()"
+                                style="background: #2ecc71; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-family: 'Kanit';">เล่นอีกครั้ง</button>
+                        </div>
+                        <canvas id="gameCanvas" width="400" height="400"></canvas>
+                    </div>
+                    <div class="controls-hint">ใช้ปุ่ม WASD ในการควบคุมงู</div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="knowledge" class="page px-4">
+            <div class="game-container-full">
+                <div class="text-center mb-4">
+                    <h1 class="text-3xl font-bold text-dark-green">ความรู้ไม่ลับ ฉบับผู้พิทักษ์</h1>
+                </div>
+                <div class="knowledge-container">
+                    <div class="wheel-section">
+                        <div id="wheel" class="wheel-canvas"
+                            style="width: 350px; height: 350px; border-radius: 50%; border: 8px solid #333; transition: transform 3s cubic-bezier(0.1, 0, 0, 1); background: conic-gradient(#ff6b6b 0% 25%, #4ecdc4 25% 50%, #ffe66d 50% 75%, #1a535c 75% 100%); position: relative;">
+                            <div
+                                style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 15px solid transparent; border-right: 15px solid transparent; border-top: 25px solid #333; z-index: 10;">
+                            </div>
+                        </div>
+                        <button class="spin-btn" onclick="spinWheel()">หมุนวงล้อเพื่อรับความรู้</button>
+                    </div>
+
+                    <div id="knowledge-display" class="knowledge-card">
+                        <h3 id="knowledge-title">ความรู้ไม่ลับ</h3>
+                        <p id="knowledge-text">กดปุ่มหมุนวงล้อเพื่อเริ่มเรียนรู้เกร็ดความรู้ด้านพลังงานและสิ่งแวดล้อม!
+                        </p>
+                        <img id="knowledge-img" src="https://via.placeholder.com/400x250" style="display: none;">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-300 py-12 px-6 border-t-4 border-green-600">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">EESH KMUTT</h4>
+                <p class="text-sm leading-relaxed">ศูนย์การจัดการด้านพลังงาน สิ่งแวดล้อม ความปลอดภัยและอาชีวอนามัย</p>
+                <p class="text-sm leading-relaxed">มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี</p>
+            </div>
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">ช่องทางติดต่อ</h4>
+                <ul class="space-y-2 text-sm">
+                    <li>📍 126 ถนนประชาอุทิศ เขตทุ่งครุ กรุงเทพฯ 10140</li>
+                    <li>📞 02 470 8293</li>
+                    <li>📧 eesh@kmutt.ac.th</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-xl font-bold mb-4">ติดตามเรา</h4>
+                <div class="flex gap-4">
+                    <a href="#"
+                        class="bg-gray-800 p-2 rounded cursor-pointer hover:bg-blue-600 transition flex items-center gap-2"><span>Facebook</span></a>
+                    <a href="#"
+                        class="bg-gray-800 p-2 rounded cursor-pointer hover:bg-pink-600 transition flex items-center gap-2"><span>Instagram</span></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-10 pt-6 border-t border-gray-800 text-xs">
+            © 2026 Energy Environment Safety and Health (EESH). All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
